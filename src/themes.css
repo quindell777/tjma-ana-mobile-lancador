@@ -1,0 +1,63 @@
+
+
+/* m5 — Brutal — lançador */
+.theme-m5 {
+  --color-ink-black: #111111;
+  --color-paper-white: #ffffff;
+  --color-mist-gray: #e9e6dc;
+  --color-fog-white: #f8f6f0;
+  --color-slate-gray: #4d4d4d;
+  --color-ash-gray: #7a7a7a;
+  --color-smoke-gray: #9a9a9a;
+  --color-hairline: #111111;
+  --color-canvas: #f1efe7;
+  --color-line: #111111;
+  --color-on-brand: #111111;
+  --color-brand-50: #fffbe6;
+  --color-brand-100: #fff3b3;
+  --color-brand-200: #ffe97f;
+  --color-brand-300: #ffdf4d;
+  --color-brand-400: #ffd51f;
+  --color-brand-500: #f2c200;
+  --color-brand-600: #ffd000;
+  --color-brand-700: #8a6d00;
+  --color-brand-800: #6b5400;
+  --color-brand-900: #3d3000;
+  --color-sky-50: #e8fbf1;
+  --color-sky-100: #c9f5df;
+  --color-sky-400: #2fc47f;
+  --color-sky-600: #1d9a62;
+  --color-indigo-50: #ffeef7;
+  --color-indigo-400: #ff5fa8;
+  --color-indigo-700: #c2266f;
+  --color-success: #139a52;
+  --color-success-50: #e3f8ec;
+  --color-success-700: #0e7a40;
+  --font-serif: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, Consolas, monospace;
+  --radius-card: 14px;
+  --radius-card-elevated: 12px;
+  --radius-card-sm: 10px;
+  --radius-input: 10px;
+  --radius-image: 8px;
+  --radius-control: 10px;
+  --avatar-hue: 95;
+  --shadow-hairline: 0 0 0 2px var(--color-ink-black);
+  --shadow-popover: 0 0 0 2px var(--color-ink-black), 4px 4px 0 0 var(--color-ink-black);
+  --shadow-modal: 0 0 0 2px var(--color-ink-black), 6px 6px 0 0 var(--color-ink-black);
+  --shadow-artifact: 0 0 0 2px var(--color-ink-black), 4px 4px 0 0 var(--color-ink-black);
+  --shadow-brand: 0 0 0 2px var(--color-ink-black), 3px 3px 0 0 var(--color-ink-black);
+  --shadow-brand-soft: 0 0 0 2px var(--color-ink-black), 3px 3px 0 0 var(--color-ink-black);
+  --shadow-avatar: 0 0 0 2px var(--color-ink-black);
+  color-scheme: light;
+  color: var(--color-ink-black);
+  background: var(--color-canvas);
+  font-family: var(--font-sans);
+}
+.theme-m5 h1,.theme-m5 h2,.theme-m5 .font-serif{font-weight:850;font-stretch:115%;letter-spacing:-0.02em;text-transform:none}
+.theme-m5 .tabular-nums{font-family:var(--font-mono)}
+.theme-m5 .font-serif em,.theme-m5 h1 em,.theme-m5 h2 em{font-style:normal;background:var(--color-brand-600);padding:0 .12em;box-shadow:2px 2px 0 var(--color-ink-black)}
+
+:is(button, a, label, form, input, select, textarea, [role='tablist']).rounded-full { border-radius: var(--radius-control, 9999px); }
+.theme-m5 { --chart-1: #c9a000; --chart-2: #1c8fd6; --chart-3: #e0428c; }
